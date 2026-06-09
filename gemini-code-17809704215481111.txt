@@ -1,0 +1,9 @@
+crypto-legacy/
+├── index.html          <-- La página principal
+├── about.html          <-- La sección "About Us"
+├── products.html       <-- El catálogo de gorras
+├── css/
+│   └── styles.css      <-- Los colores (negro, dorado, gris)
+├── js/
+│   └── main.js         <-- El funcionamiento del carrito
+└── assets/             <-- Tus imágenes (las gorras de imalen dela compania.jpg)

@@ -1,0 +1,112 @@
+/* Sección de Contacto */
+.contact-section {
+    background-color: #0b0b0b;
+    padding: 80px 5%;
+    border-top: 1px solid #222222;
+}
+
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contact-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.contact-subtitle {
+    text-align: center;
+    color: #888888;
+    margin-bottom: 50px;
+}
+
+/* Distribución en dos columnas */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+}
+
+/* Estilos del Formulario */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #c5a059; /* Dorado para etiquetas */
+}
+
+.form-group input, 
+.form-group textarea {
+    background-color: #111111;
+    border: 1px solid #333333;
+    color: #ffffff;
+    padding: 12px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #c5a059; /* Cambia a dorado al escribir */
+}
+
+/* Botón de Enviar */
+.btn-submit {
+    background-color: #c5a059;
+    color: #0b0b0b;
+    border: none;
+    padding: 15px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+}
+
+.btn-submit:hover {
+    background-color: #ffffff;
+}
+
+/* Columna de Información */
+.contact-info h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.contact-info p {
+    color: #cccccc;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.social-box {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #222222;
+}
+
+.social-links-text {
+    margin-top: 15px;
+    color: #c5a059;
+    font-size: 14px;
+    letter-spacing: 1px;
+}

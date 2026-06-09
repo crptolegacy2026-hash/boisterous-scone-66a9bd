@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Crypto Legacy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAV BAR (Se mantiene igual para consistencia) -->
+    <header>
+        <div class="logo">CRYPTO LEGACY</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="cart-icon">Cart (0)</div>
+    </header>
+
+    <!-- SHOP TITLE -->
+    <main class="shop-container">
+        <h1 class="shop-title">LIMITED EDITION COLLECTION</h1>
+        <p class="shop-subtitle">Exclusive premium leather caps. Built to last.</p>
+
+        <!-- PRODUCTS GRID -->
+        <div class="products-grid">
+            
+            <!-- 1. Legacy Black -->
+            <div class="product-card">
+                <span class="badge">Limited Edition</span>
+                <img src="assets/legacy-black.jpg" alt="Legacy Black Cap">
+                <h3>LEGACY BLACK</h3>
+                <p class="price">$85.00 USD</p>
+                <button class="btn-add" onclick="addToCart('Legacy Black')">ADD TO CART</button>
+            </div>
+
+            <!-- 2. Legacy Brown -->
+            <div class="product-card">
+                <span class="badge">Limited Edition</span>
+                <img src="assets/legacy-brown.jpg" alt="Legacy Brown Cap">
+                <h3>LEGACY BROWN</h3>
+                <p class="price">$85.00 USD</p>
+                <button class="btn-add" onclick="addToCart('Legacy Brown')">ADD TO CART</button>
+            </div>
+
+            <!-- 3. Legacy White -->
+            <div class="product-card">
+                <span class="badge">Limited Edition</span>
+                <img src="assets/legacy-white.jpg" alt="Legacy White Cap">
+                <h3>LEGACY WHITE</h3>
+                <p class="price">$85.00 USD</p>
+                <button class="btn-add" onclick="addToCart('Legacy White')">ADD TO CART</button>
+            </div>
+
+            <!-- 4. Legacy All Black -->
+            <div class="product-card">
+                <span class="badge">Limited Edition</span>
+                <img src="assets/legacy-all-black.jpg" alt="Legacy All Black Cap">
+                <h3>LEGACY ALL BLACK</h3>
+                <p class="price">$85.00 USD</p>
+                <button class="btn-add" onclick="addToCart('Legacy All Black')">ADD TO CART</button>
+            </div>
+
+            <!-- 5. Legacy Grey -->
+            <div class="product-card">
+                <span class="badge">Limited Edition</span>
+                <img src="assets/legacy-grey.jpg" alt="Legacy Grey Cap">
+                <h3>LEGACY GREY</h3>
+                <p class="price">$85.00 USD</p>
+                <button class="btn-add" onclick="addToCart('Legacy Grey')">ADD TO CART</button>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

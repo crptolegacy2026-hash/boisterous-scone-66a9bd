@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | Crypto Legacy</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">CRYPTO LEGACY</div>
+        <nav>
+            <a href="index.html">Return to Shop</a>
+        </nav>
+    </header>
+
+    <main class="checkout-container">
+        
+        <!-- COLUMNA IZQUIERDA: DATOS DE ENVÍO -->
+        <section class="checkout-form-section">
+            <h2>1. Shipping Details</h2>
+            <form class="checkout-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="John" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Doe" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="john@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Shipping Address</label>
+                    <input type="text" placeholder="Street Address, Apartment, Suite" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>City</label>
+                        <input type="text" placeholder="New York" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Postal / ZIP Code</label>
+                        <input type="text" placeholder="10001" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Country</label>
+                    <input type="text" placeholder="United States" required>
+                </div>
+            </form>
+        </section>
+
+        <!-- COLUMNA DERECHA: RESUMEN Y PAGO -->
+        <section class="checkout-summary-section">
+            <h2>2. Order Summary</h2>
+            
+            <div class="summary-box">
+                <div class="summary-row">
+                    <span>Premium Leather Cap (x1)</span>
+                    <span>$85.00 USD</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span class="gold-text">FREE</span>
+                </div>
+                <hr class="dark-divider">
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span class="gold-text">$85.00 USD</span>
+                </div>
+            </div>
+
+            <h2>3. Payment Method</h2>
+            <div class="payment-methods">
+                <!-- Opción Cripto (Alineada al concepto Beyond Fiat) -->
+                <label class="payment-option">
+                    <input type="radio" name="payment" checked>
+                    <span class="option-title">Pay with Crypto (BTC, ETH, USDC)</span>
+                </label>
+                
+                <!-- Opción Tarjeta -->
+                <label class="payment-option">
+                    <input type="radio" name="payment">
+                    <span class="option-title">Credit / Debit Card</span>
+                </label>
+            </div>
+
+            <button class="btn-complete-order">COMPLETE ORDER</button>
+        </section>
+
+    </main>
+
+</body>
+</html>

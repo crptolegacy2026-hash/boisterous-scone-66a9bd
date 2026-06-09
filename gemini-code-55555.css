@@ -1,0 +1,89 @@
+/* Contenedor de la Tienda */
+.shop-container {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.shop-title {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.shop-subtitle {
+    color: #888888;
+    margin-bottom: 50px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Grid de Productos */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* Tarjeta de Producto Individual */
+.product-card {
+    background-color: #111111;
+    border: 1px solid #222222;
+    padding: 20px;
+    border-radius: 4px;
+    position: relative;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: #c5a059; /* Brillo dorado al pasar el mouse */
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    letter-spacing: 1px;
+    margin: 15px 0 5px 0;
+}
+
+.product-card .price {
+    color: #c5a059;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Etiqueta de Edición Limitada */
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #c5a059;
+    color: #0b0b0b;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 4px 8px;
+    letter-spacing: 1px;
+}
+
+/* Botón Añadir al Carrito */
+.btn-add {
+    width: 100%;
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn-add:hover {
+    background-color: #ffffff;
+    color: #0b0b0b;
+}
